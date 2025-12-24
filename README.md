@@ -1,4 +1,4 @@
-# Smart Attendance System using Face Detection with Open CV
+# Celebrity Image Classification using Face with Open CV
 
 ### Software Engineering mini project 
 
